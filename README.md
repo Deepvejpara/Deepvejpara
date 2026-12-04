@@ -127,10 +127,18 @@ Currently pursuing | 3-year programme
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Deepvejpara&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Deep's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepvejpara&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<table>
+<tr>
+<td valign="top">
+<img src="https://github-stats-extended.vercel.app/api?username=Deepvejpara&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Statistics" />
+</td>
+<td valign="top">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Deepvejpara&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Most Used Languages" />
+</td>
+</tr>
+</table>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Deepvejpara&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Deepvejpara&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
